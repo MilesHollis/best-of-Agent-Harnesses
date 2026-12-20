@@ -1,31 +1,36 @@
-# What changed in agent harnesses: 2026-11-29
+# What changed in agent harnesses: 2026-12-20
 
-Changes to the best-of-Agent-Harnesses list since the 2026-11-22 refresh. The list now ranks 186 agent harnesses, and the star counts below come from GitHub on 2026-11-29.
+Changes to the best-of-Agent-Harnesses list since the 2026-11-29 refresh. The list now ranks 184 agent harnesses, and the star counts below come from GitHub on 2026-12-20.
 
 ## Biggest star gains
 
 | Harness | Category | Stars | Gain |
 |---|---|---:|---:|
-| [superpowers](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/superpowers/) | Coding harness configs and SDKs | 330k | +5,754 |
-| [Anthropic Skills](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/skills/) | Coding harness configs and SDKs | 202k | +3,353 |
-| [DeepSeek Harness](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deepseek-harness/) | Coding agent products (IDEs, CLIs, full suites) | 289k | +3,240 |
-| [Hermes](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hermes-agent/) | Personal agent runtimes | 267k | +1,603 |
-| [claude-mem](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/claude-mem/) | Memory and state | 121k | +1,597 |
-| [addyosmani/agent-skills](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-skills/) | Coding harness configs and SDKs | 121k | +1,576 |
-| [OpenJarvis](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/) | Personal agent runtimes | 19.5k | +1,504 |
-| [opencode](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/opencode/) | Coding agent products (IDEs, CLIs, full suites) | 230k | +1,419 |
-| [pi](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/pi/) | Coding agent products (IDEs, CLIs, full suites) | 125k | +1,372 |
-| [chrome-devtools-mcp](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/chrome-devtools-mcp/) | Plugins, MCPs, CLI tools | 59.8k | +999 |
+| [superpowers](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/superpowers/) | Coding harness configs and SDKs | 341k | +11,427 |
+| [DeepSeek Harness](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deepseek-harness/) | Coding agent products (IDEs, CLIs, full suites) | 298k | +9,153 |
+| [context-mode](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/context-mode/) | Progressive disclosure harnesses | 43.1k | +8,546 |
+| [Anthropic Skills](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/skills/) | Coding harness configs and SDKs | 210k | +7,870 |
+| [Hermes](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/hermes-agent/) | Personal agent runtimes | 275k | +7,805 |
+| [opencode](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/opencode/) | Coding agent products (IDEs, CLIs, full suites) | 235k | +4,744 |
+| [addyosmani/agent-skills](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-skills/) | Coding harness configs and SDKs | 126k | +4,570 |
+| [chrome-devtools-mcp](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/chrome-devtools-mcp/) | Plugins, MCPs, CLI tools | 64k | +4,183 |
+| [OpenJarvis](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/) | Personal agent runtimes | 23k | +3,475 |
+| [pi](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/pi/) | Coding agent products (IDEs, CLIs, full suites) | 128k | +3,168 |
 
 ## Fastest growing
 
 Projects that already had 500+ stars.
 
-- [OpenJarvis](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/): +8.4% (18k to 19.5k stars)
-- [HarnessRouter](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/harnessrouter/): +4.5% (4.4k to 4.6k stars)
-- [PraisonAI](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/praisonai/): +4.1% (9.4k to 9.8k stars)
-- [Desplega Agent Swarm](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-swarm/): +3.5% (1.1k to 1.1k stars)
-- [ClawBench](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/clawbench/): +3.5% (1.3k to 1.4k stars)
+- [context-mode](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/context-mode/): +24.7% (34.6k to 43.1k stars)
+- [OpenJarvis](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/openjarvis/): +17.8% (19.5k to 23k stars)
+- [deja](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/deja-vu/): +15.3% (1.7k to 2k stars)
+- [Terminal-Bench](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/terminal-bench/): +13.3% (1.2k to 1.3k stars)
+- [Desplega Agent Swarm](https://ryanalberts.github.io/best-of-Agent-Harnesses/h/agent-swarm/): +8.6% (1.1k to 1.2k stars)
+
+## Archived or removed
+
+- langgraph-bigtool (`langchain-ai/langgraph-bigtool`): left the ranked list
+- Docker MCP Gateway (`docker/mcp-gateway`): left the ranked list
 
 ## Get this every week
 
